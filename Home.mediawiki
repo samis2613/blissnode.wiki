@@ -1,0 +1,18 @@
+== Skype protocol studies ==
+*[https://web.archive.org/web/20121230221436/https://www.oklabs.net/category/skype-reverse]
+*[https://web.archive.org/web/20110101000000*/http://skype-open-source.blogspot.com]
+*[https://web.archive.org/web/20121119052943/http://www1.cs.columbia.edu/~salman/skype]
+*[https://kirils.org/skype/]
+
+== Skype client reimplementations == 
+*[https://github.com/ouani/Skype]
+*[https://github.com/MavenRain/fakeskype]
+*[https://github.com/trolldbois/skypeopensource]
+*[https://github.com/Randl/skypeopensource2]
+*[https://github.com/urazovm/skypeopensource2_dev]
+
+== Skype protocol debug tools ==
+*[https://github.com/nufroftsuj/tools]
+*[https://github.com/bato3/skype_part3_source]
+*[https://github.com/matthiasbock/OpenSkype]
+*[https://github.com/samis2613/oSkype]
