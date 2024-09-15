@@ -15,4 +15,4 @@
 *[https://github.com/nufroftsuj/tools]
 *[https://github.com/bato3/skype_part3_source]
 *[https://github.com/matthiasbock/OpenSkype]
-*[https://github.com/samis2613/oSkype]
+*[https://github.com/samis2613/oSky]
